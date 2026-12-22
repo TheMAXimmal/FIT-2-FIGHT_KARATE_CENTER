@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --overlay-hero: 0 0% 0%;
+  --whatsapp: 142 70% 49%;
+  --whatsapp-foreground: 0 0% 100%;
+  --overlay-dark: 0 0% 0%;
+  --overlay-white: 0 0% 100%;
+  --logo-blue: 213 72% 46%;
+  --logo-blue-foreground: 0 0% 100%;
+  --topbar-bg: 222 40% 5%;
+  --logo-purple: 271 91% 65%;
+  --gold: 43 90% 47%;
+  --gold-foreground: 0 0% 100%;
+  --social-fb-bg: 213 72% 46% / 0.15;
+  --social-yt-bg: 0 85% 43% / 0.15;
+  --social-yt-color: 0 85% 55%;
+  --social-yt2-bg: 0 85% 43% / 0.10;
+  --social-yt2-color: 0 75% 50%;
+  --social-x-bg: 0 0% 100% / 0.07;
+  --background: 222 33% 6%;
+  --foreground: 0 0% 96%;
+  --card: 221 39% 11%;
+  --card-foreground: 0 0% 96%;
+  --primary: 213 78% 47%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 224 37% 12%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 222 29% 15%;
+  --muted-foreground: 221 29% 65%;
+  --accent: 43 80% 46%;
+  --accent-foreground: 0 0% 100%;
+  --border: 220 42% 20%;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-heading: "Oswald", -apple-system, BlinkMacSystemFont, sans-serif;
+  --radius: 0.5rem;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
