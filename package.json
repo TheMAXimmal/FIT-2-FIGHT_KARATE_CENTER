@@ -2,6 +2,7 @@
   "name": "fit2fight-karate-center",
   "version": "1.0.0",
   "private": true,
+  "engines": { "node": "20.11.0" },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
