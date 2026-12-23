@@ -45,7 +45,7 @@ const stats = [
 const programs = [
   { id: 'p1', title: 'Kids Karate', age: 'Ages 5–14', description: 'Build confidence, focus and discipline through fun, structured Shotokan training designed for young learners.', image: '/kids-program_1.jpeg' },
   { id: 'p2', title: 'Adult Training', age: 'Ages 15+', description: 'Master traditional Shotokan techniques, improve fitness and earn your belt under expert coaching.', image: '/adults-program_2.jpeg' },
-  { id: 'p3', title: 'Women's Self-Defence', age: 'All Ages', description: 'Practical self-defence skills tailored for women — build awareness, confidence and the ability to protect yourself.', image: '/women-self-defense-program_3.jpeg' },
+  { id: 'p3', title: "Women's Self-Defence", age: 'All Ages', description: 'Practical self-defence skills tailored for women — build awareness, confidence and the ability to protect yourself.', image: '/women-self-defense-program_3.jpeg' },
   { id: 'p4', title: 'Competition Training', age: 'All Levels', description: 'Intensive training for students aiming to compete at district, state and national level tournaments.', image: '/Competition_4.jpeg' },
 ];
 
