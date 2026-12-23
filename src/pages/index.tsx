@@ -17,7 +17,7 @@ const IconPhone = () => <svg className="w-5 h-5" fill="none" stroke="currentColo
 const IconMail = () => <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>;
 const IconMapPin = () => <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path strokeLinecap="round" strokeLinejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>;
 const IconClock = () => <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>;
-const IconChat = () => <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z" /></svg>;
+const IconChat = () => <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>;
 const IconChevronDown = () => <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" /></svg>;
 const IconMenu = () => <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" /></svg>;
 const IconX = () => <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>;
@@ -35,26 +35,27 @@ const stagger = { hidden: {}, visible: { transition: { staggerChildren: 0.12 } }
 
 // ── DATA ──────────────────────────────────────────────────────────────
 const stats = [
-  { id: 's1', value: '15+', label: 'Years of Excellence' },
-  { id: 's2', value: '500+', label: 'Students Trained' },
-  { id: 's3', value: '50+', label: 'Tournament Medals' },
-  { id: 's4', value: '100%', label: 'WTSKF Certified' },
+  { id: 's1', value: '500+', label: 'Students Trained' },
+  { id: 's2', value: '10+', label: 'Years of Excellence' },
+  { id: 's3', value: 'WTSKF, KIO', label: 'Affiliated Bodies' },
+  { id: 's4', value: '4', label: 'Training Programs' },
+  { id: 's5', value: '380+', label: 'Tournament Medals' },
 ];
 
 const programs = [
-  { id: 'p1', title: 'Kids Karate', age: 'Ages 5–14', description: 'Build confidence, discipline and fitness through structured Shotokan training designed for young learners.', image: '/kids-program_1.jpeg' },
-  { id: 'p2', title: 'Adult Training', age: 'Ages 15+', description: 'Comprehensive Shotokan karate for adults — from beginner basics to advanced kata and kumite.', image: '/adults-program_2.jpeg' },
-  { id: 'p3', title: 'Self-Defence', age: 'Girls & Women', description: 'Practical self-defence techniques tailored for girls and women in a safe, supportive environment.', image: '/women-self-defense-program_3.jpeg' },
-  { id: 'p4', title: 'Competition', age: 'All Levels', description: 'Intensive competition training for students aiming to represent at district, state and national tournaments.', image: '/Competition_4.jpeg' },
+  { id: 'p1', title: 'Kids Karate', age: 'Ages 5–14', description: 'Build confidence, focus and discipline through fun, structured Shotokan training designed for young learners.', image: '/kids-program_1.jpeg' },
+  { id: 'p2', title: 'Adult Training', age: 'Ages 15+', description: 'Master traditional Shotokan techniques, improve fitness and earn your belt under expert coaching.', image: '/adults-program_2.jpeg' },
+  { id: 'p3', title: 'Women's Self-Defence', age: 'All Ages', description: 'Practical self-defence skills tailored for women — build awareness, confidence and the ability to protect yourself.', image: '/women-self-defense-program_3.jpeg' },
+  { id: 'p4', title: 'Competition Training', age: 'All Levels', description: 'Intensive training for students aiming to compete at district, state and national level tournaments.', image: '/Competition_4.jpeg' },
 ];
 
 const benefits = [
-  { id: 'b1', icon: 'shield', title: 'Self-Defence', body: 'Learn practical techniques to protect yourself and your loved ones in real-world situations.' },
-  { id: 'b2', icon: 'heart', title: 'Fitness & Health', body: 'Full-body workouts that improve strength, flexibility, coordination and cardiovascular health.' },
-  { id: 'b3', icon: 'star', title: 'Mental Discipline', body: 'Develop focus, perseverance and a growth mindset that extends far beyond the dojo.' },
-  { id: 'b4', icon: 'users', title: 'Community', body: 'Join a welcoming family of martial artists who support and inspire each other every day.' },
-  { id: 'b5', icon: 'trophy', title: 'Competition', body: 'Compete at district, state and national levels under expert coaching and structured preparation.' },
-  { id: 'b6', icon: 'award', title: 'WTSKF Certified', body: 'Train under internationally recognised WTSKF-affiliated instructors with proven credentials.' },
+  { id: 'b1', icon: 'shield', title: 'Self-Defence', body: 'Learn practical Shotokan techniques that work in real-world situations.' },
+  { id: 'b2', icon: 'heart', title: 'Fitness', body: 'Full-body conditioning, flexibility and stamina built through every class.' },
+  { id: 'b3', icon: 'star', title: 'Mental Discipline', body: 'Develop focus, patience and resilience that carry into every area of life.' },
+  { id: 'b4', icon: 'users', title: 'Community', body: 'Train alongside a supportive dojo family that pushes you to be your best.' },
+  { id: 'b5', icon: 'trophy', title: 'Competition', body: 'Represent Balasore at district, state and national tournaments with confidence.' },
+  { id: 'b6', icon: 'award', title: 'WTSKF Certified', body: 'Internationally recognised belt grading through the World Traditional Shotokan Karate Federation.' },
 ];
 
 const schedule = [
@@ -180,7 +181,7 @@ export default function HomePage() {
           <motion.div initial="hidden" animate="visible" variants={stagger} className="max-w-3xl">
             <motion.p variants={fadeUp} className="inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase mb-6 px-3 py-1.5 rounded-full border"
               style={{ color: 'hsl(var(--primary))', borderColor: 'hsl(var(--primary) / 0.4)', background: 'hsl(var(--primary) / 0.1)', fontFamily: 'var(--font-sans)' }}>
-              WTSKF Affiliated · Balasore, Odisha
+              WTSKF AND KIO AFFILIATED · BALASORE, ODISHA
             </motion.p>
             <motion.h1 variants={fadeUp} className="font-bold leading-none mb-6"
               style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2.8rem, 8vw, 5.5rem)', color: 'hsl(var(--overlay-white))', letterSpacing: '-0.02em' }}>
@@ -189,12 +190,12 @@ export default function HomePage() {
             </motion.h1>
             <motion.p variants={fadeUp} className="text-lg md:text-xl mb-10 max-w-xl leading-relaxed"
               style={{ color: 'hsl(var(--overlay-white) / 0.75)', fontFamily: 'var(--font-sans)' }}>
-              Shotokan Karate for kids, adults and women. Build courage, discipline and real-world self-defence skills.
+              Shotokan Karate classes for kids, adults and women in Balasore. Build courage, discipline and real self-defence skills under expert guidance.
             </motion.p>
             <motion.div variants={fadeUp} className="flex flex-wrap gap-4">
               <a href="#contact" className="px-8 py-4 rounded-full font-bold text-base transition-all hover:scale-105 hover:shadow-lg"
                 style={{ background: 'hsl(var(--primary))', color: 'hsl(var(--primary-foreground))', fontFamily: 'var(--font-sans)', boxShadow: '0 0 32px hsl(var(--primary) / 0.4)' }}>
-                Book a Free Trial Class
+                Enroll Now — First Hands-on FREE!!
               </a>
               <a href={WHATSAPP} target="_blank" rel="noopener noreferrer"
                 className="flex items-center gap-2 px-8 py-4 rounded-full font-bold text-base transition-all hover:scale-105"
@@ -213,7 +214,7 @@ export default function HomePage() {
       <section className="py-10 border-y" style={{ background: 'hsl(var(--card))', borderColor: 'hsl(var(--border))' }}>
         <div className="max-w-7xl mx-auto px-6">
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger}
-            className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 text-center">
             {stats.map((stat) => (
               <motion.div key={stat.id} variants={fadeUp}>
                 <div className="text-3xl md:text-4xl font-bold mb-1" style={{ fontFamily: 'var(--font-heading)', color: 'hsl(var(--primary))' }}>{stat.value}</div>
@@ -229,20 +230,19 @@ export default function HomePage() {
         <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger}
           className="grid md:grid-cols-2 gap-16 items-center">
           <motion.div variants={fadeUp}>
-            <p className="text-xs font-semibold tracking-widest uppercase mb-4" style={{ color: 'hsl(var(--primary))', fontFamily: 'var(--font-sans)' }}>About Us</p>
+            <p className="text-xs font-semibold tracking-widest uppercase mb-4" style={{ color: 'hsl(var(--primary))', fontFamily: 'var(--font-sans)' }}>WHO WE ARE</p>
             <h2 className="font-bold mb-6 leading-tight" style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2rem, 4vw, 3rem)', color: 'hsl(var(--foreground))' }}>
-              More Than a Dojo — A Way of Life
+              Balasore's Premier Shotokan Karate Center
             </h2>
             <p className="text-base leading-relaxed mb-6" style={{ color: 'hsl(var(--muted-foreground))', fontFamily: 'var(--font-sans)' }}>
-              Fit-2-Fight Karate Center has been shaping champions in Balasore for over 15 years. Under WTSKF-affiliated instruction, we teach authentic Shotokan Karate that builds not just physical strength, but character, confidence and community.
-            </p>
+              Fit-2-Fight Karate Center was founded with a single mission — to make authentic Shotokan Karate accessible to everyone in Balasore. Affiliated with the World Traditional Shotokan Karate Federation (WTSKF) and Karate India Organization (KIO), we train students of all ages and stature to develop not just physical strength, but the mental fortitude and values that last a lifetime.            </p>
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold border"
               style={{ color: 'hsl(var(--primary))', borderColor: 'hsl(var(--primary) / 0.4)', background: 'hsl(var(--primary) / 0.08)', fontFamily: 'var(--font-sans)' }}>
-              <IconAward /> WTSKF Affiliated · Shotokan Karate
+              <IconAward /> World Traditional Shotokan Karate Federation (WTSKF) · Karate India Organization (KIO) · Odisha State Shotokan Karate-Do Association (OSSKA)
             </div>
           </motion.div>
           <motion.div variants={stagger} className="grid grid-cols-2 gap-4">
-            {['Courage', 'Discipline', 'Teamwork', 'Selflessness'].map((val, i) => (
+            {['COURAGE', 'DISCIPLINE', 'TEAMWORK', 'SELFLESSNESS'].map((val, i) => (
               <motion.div key={i} variants={fadeUp} className="p-6 rounded-2xl border text-center"
                 style={{ background: 'hsl(var(--card))', borderColor: 'hsl(var(--border))' }}>
                 <div className="text-2xl font-bold mb-2" style={{ fontFamily: 'var(--font-heading)', color: 'hsl(var(--primary))' }}>{val}</div>
@@ -259,7 +259,7 @@ export default function HomePage() {
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger} className="text-center mb-16">
             <motion.p variants={fadeUp} className="text-xs font-semibold tracking-widest uppercase mb-3" style={{ color: 'hsl(var(--primary))', fontFamily: 'var(--font-sans)' }}>Our Programs</motion.p>
             <motion.h2 variants={fadeUp} className="font-bold" style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2rem, 4vw, 3rem)', color: 'hsl(var(--foreground))' }}>
-              Training for Every Level
+              Find Your Path
             </motion.h2>
           </motion.div>
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger}
