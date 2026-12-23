@@ -42,10 +42,10 @@ const stats = [
 ];
 
 const programs = [
-  { id: 'p1', title: 'Kids Karate', age: 'Ages 5–14', description: 'Build confidence, discipline and fitness through structured Shotokan training designed for young learners.', image: 'https://images.unsplash.com/photo-1555597673-b21d5c935865?w=600&q=80' },
-  { id: 'p2', title: 'Adult Training', age: 'Ages 15+', description: 'Comprehensive Shotokan karate for adults — from beginner basics to advanced kata and kumite.', image: 'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80' },
-  { id: 'p3', title: 'Self-Defence', age: 'Girls & Women', description: 'Practical self-defence techniques tailored for girls and women in a safe, supportive environment.', image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80' },
-  { id: 'p4', title: 'Competition', age: 'All Levels', description: 'Intensive competition training for students aiming to represent at district, state and national tournaments.', image: 'https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=600&q=80' },
+  { id: 'p1', title: 'Kids Karate', age: 'Ages 5–14', description: 'Build confidence, discipline and fitness through structured Shotokan training designed for young learners.', image: '/kids-program_1.jpeg' },
+  { id: 'p2', title: 'Adult Training', age: 'Ages 15+', description: 'Comprehensive Shotokan karate for adults — from beginner basics to advanced kata and kumite.', image: '/adults-program_2.jpeg' },
+  { id: 'p3', title: 'Self-Defence', age: 'Girls & Women', description: 'Practical self-defence techniques tailored for girls and women in a safe, supportive environment.', image: '/women-self-defense-program_3.jpeg' },
+  { id: 'p4', title: 'Competition', age: 'All Levels', description: 'Intensive competition training for students aiming to represent at district, state and national tournaments.', image: '/Competition_4.jpeg' },
 ];
 
 const benefits = [
@@ -68,7 +68,7 @@ const schedule = [
 ];
 
 const WHATSAPP = 'https://wa.me/918457863199?text=Hi%2C%20I%27d%20like%20to%20enroll%20at%20Fit-2-Fight%20Karate%20Center';
-const HERO_IMG = 'https://images.unsplash.com/photo-1555597673-b21d5c935865?w=1920&q=80';
+const HERO_IMG = '/hero_bg_image.png';
 
 export default function HomePage() {
   const [menuOpen, setMenuOpen] = useState(false);
